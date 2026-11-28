@@ -1,0 +1,31 @@
+# --- Données ---------------------------------------------------------------
+# Volumineuses (environ 215 Mo au total) et intégralement régénérables
+# depuis la source Kaggle par src/cleaning.py. Les versionner contreviendrait
+# aussi à l'usage qui veut qu'un dépôt contienne du code, non des données.
+data/
+
+# --- Modèles ---------------------------------------------------------------
+# Poids et points de sauvegarde : plusieurs centaines de méga-octets,
+# reproductibles par réexécution du notebook 03.
+models/
+checkpoints/
+
+# --- Environnement Python --------------------------------------------------
+.venv/
+__pycache__/
+*.pyc
+
+# --- Jupyter ---------------------------------------------------------------
+# Fichiers temporaires de sauvegarde automatique, sans intérêt.
+# Les sorties des notebooks sont en revanche CONSERVÉES : elles constituent
+# la trace des résultats présentés dans le mémoire.
+.ipynb_checkpoints/
+
+# --- Système ---------------------------------------------------------------
+.DS_Store
+
+# --- Secrets ---------------------------------------------------------------
+# Jeton d'API Kaggle : ne doit jamais être poussé.
+kaggle.json
+.kaggle/
+*.env
