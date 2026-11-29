@@ -29,3 +29,9 @@ __pycache__/
 kaggle.json
 .kaggle/
 *.env
+
+# Exception : les CSV bruts sont versionnés pour permettre
+# une exécution immédiate sur Colab sans dépendance externe.
+!data/raw/
+!data/raw/*.csv
+data/processed/
